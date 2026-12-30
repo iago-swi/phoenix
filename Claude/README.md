@@ -15,9 +15,9 @@ what changed in each version.
 
 ![Nightflock on wave 4, at dusk: the Aerie, a steel ship shaped like a great bird, fills the top of the screen beside a pale moon. Its amber eye is open, two gaps are shot into the armour below it, three shots rise from the player's ship and three escorts fly below.](screenshot.jpg)
 
-![Wave 2: three pale, speckled eggs drift across the dusk sky among three blue-black great ravens, and a wing has been shot off.](screenshot-brood.jpg)
+![Wave 2: three pale, speckled eggs drift across the dusk sky among three blue-black great ravens, and a wing has been shot off.](docs/captures/screenshot-brood.jpg)
 
-![The title screen: a flock in formation in front of the moon, above the word Nightflock in italic serif type, over a dusk sky and a silhouette of hills, poles and wires.](screenshot-title.jpg)
+![The title screen: a flock in formation in front of the moon, above the word Nightflock in italic serif type, over a dusk sky and a silhouette of hills, poles and wires.](docs/captures/screenshot-title.jpg)
 
 ## Run it
 
